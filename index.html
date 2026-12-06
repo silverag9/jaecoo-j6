@@ -59,7 +59,7 @@
                     All Topics
                 </button>
                 <button data-category="contacts" class="category-btn px-4 py-2 rounded-lg text-xs font-medium bg-slate-900 text-slate-300 border border-slate-800 hover:bg-slate-800 transition-all">
-    Contacts
+                    Contacts
                 </button>
                 <button data-category="infotainment" class="category-btn px-4 py-2 rounded-lg text-xs font-medium bg-slate-900 text-slate-300 border border-slate-800 hover:bg-slate-800 transition-all">
                     Infotainment & Tech
@@ -106,12 +106,26 @@
     <!-- Footer & Support Section -->
     <footer class="mt-20 border-t border-slate-800 bg-slate-900 py-10 text-center text-xs text-slate-400">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+            
+            <!-- Community Contribution Buttons -->
+            <div class="flex flex-wrap items-center justify-center gap-3">
+                <a href="https://forms.gle/whhN5MDyTpCAWd5bA" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-400 border border-emerald-500/30 font-semibold rounded-xl transition-all flex items-center space-x-2 shadow-md">
+                    <i class="fa-solid fa-plus-circle"></i>
+                    <span>Suggest a Q&A</span>
+                </a>
+                <a href="https://forms.gle/9CUHhcTgrZhHkeGK6" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 bg-rose-600/20 hover:bg-rose-600/30 text-rose-400 border border-rose-500/30 font-semibold rounded-xl transition-all flex items-center space-x-2 shadow-md">
+                    <i class="fa-solid fa-flag"></i>
+                    <span>Report Inaccurate Answer</span>
+                </a>
+            </div>
+
+            <!-- Buy Me a Milo Support Box -->
             <div class="inline-flex flex-col sm:flex-row items-center justify-center gap-3 bg-slate-950 border border-slate-800 rounded-2xl p-4 shadow-xl">
                 <div class="flex items-center space-x-2 text-slate-300 font-medium">
                     <i class="fa-solid fa-mug-hot text-emerald-400"></i>
                     <span>Found this knowledge base helpful?</span>
                 </div>
-                <a href="#supportModal" onclick="document.getElementById('supportModal').classList.remove('hidden'); return false;" class="px-4 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold rounded-xl shadow-md transition-all flex items-center space-x-2 cursor-pointer">
+                <a href="#supportModal" onclick="document.getElementById('supportModal').classList.add('flex'); document.getElementById('supportModal').classList.remove('hidden'); return false;" class="px-4 py-2 bg-emerald-600 hover:bg-emerald-500 text-white font-semibold rounded-xl shadow-md transition-all flex items-center space-x-2 cursor-pointer">
                     <i class="fa-solid fa-heart text-red-300"></i>
                     <span>Buy me a Milo</span>
                 </a>
