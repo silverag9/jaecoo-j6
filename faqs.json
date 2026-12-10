@@ -1,218 +1,254 @@
 [
     {
+        "id": "FAQ-001",
         "category": "contacts",
         "icon": "fa-headset",
         "question": "Jaecoo Aftersales Contacts & Operating Hours",
         "answer": "<strong>Important Service Numbers:</strong><br><ul><li>📱 <strong>64692262</strong> - Omoda Jaecoo aftersales WhatsApp number</li><li>☎️ <strong>67429368</strong> - Omoda Jaecoo aftersales hotline</li><li>🚨 <strong>98531969</strong> - 24 hours breakdown service number</li></ul><br><strong>Enquiries & Support:</strong><br>For any aftersales or service related enquiries, customers can WhatsApp the first number or call the hotline. It will be active during work hours:<br><br>🕒 <strong>Operating Hours:</strong><br><ul><li><strong>Weekdays:</strong> 8:30 AM – 5:30 PM</li><li><strong>Saturday:</strong> 8:30 AM – 12:30 PM</li><li><em>Closed on Sundays and Public Holidays</em></li></ul>"
     },
     {
+        "id": "FAQ-002",
         "category": "infotainment",
         "icon": "fa-mobile-screen",
         "question": "What should I do if Android Auto or Apple CarPlay fails to connect?",
         "answer": "Owners recommend a multi-step troubleshooting approach depending on the issue:<br><br>1. <strong>System Reboot & Deep Reset:</strong> Hold down both scroll wheels on the steering wheel for 10 seconds to reboot. If that fails, exit, lock the car, and let it sleep for 20–30 minutes (or 1–2 hours if the Wi-Fi/Bluetooth module overheated after a 3–5 hour continuous drive).<br>2. <strong>Hotspot Activation Fix:</strong> Connect the car's head unit to your phone's personal hotspot or local Wi-Fi first, then launch CarPlay/Android Auto (this often resolves 'Not Activated / Invalid' errors or demo mode warnings).<br>3. <strong>Clear Cache & Re-pair:</strong> Forget the Bluetooth/Wi-Fi pairing on both the car and phone. On Android, clear the Android Auto app cache/data (or uninstall AA updates) and turn off 'Wi-Fi Smart Scanning' in phone settings. On iPhone, turn off any active VPNs, toggle CarPlay off/on in Settings, or restart your phone.<br>4. <strong>Software Updates & Dongles:</strong> Vertex has released firmware updates (such as v2.13) to improve connectivity stability. Alternatively, using a wired USB-A connection or wireless dongles like 'Carlinkit' or 'WizCar' bypasses native head unit quirks."
     },
     {
+        "id": "FAQ-003",
         "category": "infotainment",
         "icon": "fa-display",
         "question": "What should I do if the main infotainment screen suddenly turns completely black or freezes?",
         "answer": "If your screen goes blank or locks up, you can perform a hard reboot of the head unit by <strong>pressing and holding both scroll buttons (or wheels) on the steering wheel for about 10 seconds</strong> until the screen goes blank and restarts. If the car completely fails to wake up or respond to the key after charging, you may need to use the mechanical key to enter and jump-start the 12V battery."
     },
     {
+        "id": "FAQ-004",
         "category": "infotainment",
         "icon": "fa-triangle-exclamation",
         "question": "Why did my infotainment system suddenly reset while driving?",
         "answer": "Occasionally, the system software may encounter a minor background glitch or memory hang, prompting an automated reboot. If it happens infrequently, it is generally harmless. However, if it recurs frequently, owners recommend checking for software updates (such as firmware v2.13) or reporting it during your next service center visit."
     },
     {
+        "id": "FAQ-005",
         "category": "infotainment",
         "icon": "fa-download",
         "question": "How can I sideload extra apps (like YouTube, Spotify, Waze, or TikTok) onto the native interface?",
         "answer": "Members have shared preparation guides and instructions to sideload apps (such as Spotify, YouTube, Waze, Google Maps, and Chrome) using an Android phone and a thumbdrive (often coordinated via community members like Hons). <em>Note: Performing a factory reset on the head unit will wipe all sideloaded apps.</em>"
     },
     {
+        "id": "FAQ-006",
         "category": "infotainment",
         "icon": "fa-volume-high",
         "question": "Why does the radio suddenly take over while I'm using Android Auto/CarPlay, or have no sound on startup?",
         "answer": "This is a known minor software quirk in the head unit. If local radio randomly cuts in over your media, switching back to your media app or using digital radio apps (like meLISTEN) via CarPlay/AA provides cleaner reception. If the radio has no sound upon starting the car, simply toggle to the next radio channel to restore audio."
     },
     {
+        "id": "FAQ-007",
         "category": "infotainment",
         "icon": "fa-radio",
         "question": "My radio has a sizzling sound.",
         "answer": "Press the right steering wheel button. When it is silence, press the Jaecoo computer button and say \u201cplay the radio\u201d."
     },
     {
+        "id": "FAQ-008",
         "category": "infotainment",
         "icon": "fa-wifi",
         "question": "Why is my CarLinko mobile app offline or failing to refresh vehicle status?",
         "answer": "If the CarLinko app shows 'Poor device network' or stops updating, check the following:<br><ul><li><strong>Phone VPNs:</strong> Turn off any active VPN on your mobile phone, as it blocks the app's connection.</li><li><strong>Signal & Server:</strong> Ensure your car isn't parked in a basement/MSCP dead zone, or check the chat to see if Jaecoo's servers are temporarily down.</li><li><strong>App Update & Reset:</strong> Ensure CarLinko is updated in your app store, or perform a head unit reboot (hold both steering wheels for 10 seconds) to re-establish the vehicle's network module.</li></ul>"
     },
     {
+        "id": "FAQ-009",
         "category": "infotainment",
         "icon": "fa-microphone",
         "question": "Why is 'Hello Jaecoo' voice control not responding or triggering randomly over humps?",
         "answer": "If voice control isn't responding, ensure <strong>Wake on Voice</strong> is toggled ON in your vehicle settings, and try pronouncing it clearly as <em>'Hello J-coo'</em> (or press the voice button next to the right steering wheel roller). Conversely, if it triggers accidentally over speed humps, minor software glitches or bumps may wake the mic; updating to the latest head unit firmware helps stabilize this."
     },
     {
+        "id": "FAQ-010",
         "category": "infotainment",
         "icon": "fa-radio",
         "question": "Why does the steering wheel roller cycle through all radio frequencies instead of my saved favourites?",
         "answer": "Owners have noted that the head unit's radio roller is mapped to scan the full frequency band rather than saved favourites, and radio memory may reset after a head unit reboot. For a smoother experience, many owners stream radio via CarPlay/Android Auto using apps like meLISTEN."
     },
     {
+        "id": "FAQ-011",
         "category": "charging",
         "icon": "fa-bolt",
-        "question": "How do I stop an active charging session if the app or station fails to terminate it?",
+        "question": "How do I stop an active DC charging session if the app or station fails to terminate it?",
         "answer": "You can manually force-stop or pause the active session directly from the central touchscreen by going into the <strong>Charging</strong> or <strong>Energy</strong> control menu and tapping <strong>Stop Charging</strong>."
     },
     {
+        "id": "FAQ-012",
         "category": "charging",
         "icon": "fa-plug-circle-exclamation",
         "question": "What should I do if the charging cable is stuck or the charging port flap won't open/closes on its own?",
         "answer": "<ul><li><strong>Stuck Charging Cable:</strong> Ensure charging has stopped.</li><li><u>Method 1:</u> From the dashboard, press the 'car' icon and navigate to 'Charging'. Press the 'Entry Plug' button. This button will only appear when the charging cable is plugged in.</li><li><u>Method 2:</u> Press the unlock button on your key fob twice to release the locking pin.</li><li><u>Method 3:</u> If it still remains locked, pull the manual emergency release cable located inside the rear boot side trim.</li><br><li><strong>Flap Won't Open or Auto-Closes:</strong> When not actively charging, the motorized flap may automatically close after a short timeout (even onto the charging gun if left unplugged). If the dashboard button doesn't open it, try gently pressing the flap or locking/unlocking the car.</li></ul>"
     },
     {
+        "id": "FAQ-013",
         "category": "charging",
         "icon": "fa-car-battery",
         "question": "Should I charge the Jaecoo J6 battery to 100%?",
         "answer": "Yes. The J6 uses a Lithium Iron Phosphate (LFP) battery, which safely supports and actually benefits from being charged to 100% regularly (especially via AC charging after dipping below 10% periodically) to ensure proper cell balancing and accurate range calibration by the Battery Management System (BMS)."
     },
     {
+        "id": "FAQ-014",
         "category": "charging",
         "icon": "fa-camera",
         "question": "What dashcam function will cause heavy 12V battery drain, and how does the 12V battery behave?",
         "answer": "Parking surveillance modes draw continuous power, prompting owners to recommend installing dedicated external battery packs (such as 12V LFP packs) to reduce strain on the vehicle's 12V battery, or ensuring your dashcam has a voltage cutoff.<br><br><em>Note: The J6's BMS monitors the 12V battery every 2 hours and automatically triggers smart charging (around 13.4V) for 2 hours whenever voltage drops below 12.3V—seeing 13.4V while parked is normal and safe.</em>"
     },
     {
+        "id": "FAQ-015",
         "category": "range",
         "icon": "fa-road",
         "question": "What real-world driving range can owners expect from the Cat A model?",
         "answer": "While regional brochures cite 426 km (NEDC), Singapore's official rating for the Cat A RWD (65.69 kWh) is 354 km WLTP Combined (507 km WLTP City). In real-world mixed driving, owners typically achieve <strong>310–360 km per charge</strong>.<br>Personally, my range is 383-385 km at 100%, with average 11.7 kWh/100km on the odometer."
     },
     {
+        "id": "FAQ-016",
         "category": "charging",
         "icon": "fa-gas-pump",
         "question": "What should I know about public charging networks?",
         "answer": "To charge, you will need to download the app of the company you are charging with (e.g., Charge+, SP, GoParkin, ENEReady). Public AC chargers in Singapore mostly range from $0.60/kWh onwards [as of Dec 2026], while DC chargers (especially in malls) cost more and enforce idle fees—typically $0.50/min after a 15–30 minute grace period once charging completes. <em>Tip: Ensure your car is in Park/Lock mode if a station gets stuck on 'Activating'.</em>"
     },
     {
+        "id": "FAQ-017",
         "category": "mods",
         "icon": "fa-boxes-packing",
         "question": "How do I participate in community group buys (e.g., RHD frunks, hydraulic struts)?",
         "answer": "Group buys are frequently organized by community volunteers in the chat. Members typically transfer a 50% deposit, submit a screenshot confirmation, and coordinate installations with partner workshops or installers. Look out for GB or other deals in the Telegram chat."
     },
     {
+        "id": "FAQ-018",
         "category": "mods",
         "icon": "fa-shield-halved",
         "question": "Can side steps and roof racks pass local vehicle inspections (LTA compliance)?",
         "answer": "Yes, aftermarket side steps generally pass inspection as long as they do not exceed the legal overall width of the car. However, owners note that roof racks significantly increase car-wash time and require wind deflectors to mitigate highway wind noise. In addition, be careful when driving into older multistorey carparks where the height limit is significantly lower."
     },
     {
+        "id": "FAQ-019",
         "category": "mods",
         "icon": "fa-filter",
         "question": "Should I install a front bumper insect/debris net and upgrade the cabin HEPA air filter?",
         "answer": "Yes. Owners strongly recommend installing a non-destructive front bumper protective mesh net (available on Taobao/ PinDuoDuo) to prevent stones, sand, leaves, and insects from entering the lower air intake and damaging the A/C condenser/compressor. Additionally, replacing the stock cabin HEPA filter (located under the front bonnet/frunk) with an active charcoal filter helps reduce outside exhaust smells."
     },
     {
+        "id": "FAQ-020",
         "category": "mods",
         "icon": "fa-plug",
         "question": "Does the Jaecoo J6 have a functional OBD2 port for aftermarket HUDs or scanners?",
         "answer": "The J6's OBD2 port is located at the bottom-left area behind the glovebox. However, owners note that it uses an EV-specific protocol—standard ICE OBD2 dongles and generic HUDs generally cannot read speed or battery telemetry from it, though specialized diagnostic scanners can read fault codes."
     },
     {
+        "id": "FAQ-021",
         "category": "maintenance",
         "icon": "fa-wrench",
         "question": "How do owners fix annoying door rattles or loose internal panels?",
         "answer": "A popular fix is engaging soundproofing and dampening services for the door panels (single or multi-layer treatment), which reinforces loose clips and panels to eliminate rattles. Some owners also note that minor body creaks from expanding metal and plastics tend to settle and disappear naturally after the first 10,000 km."
     },
     {
+        "id": "FAQ-022",
         "category": "maintenance",
         "icon": "fa-triangle-exclamation",
         "question": "What does the red triangle warning light with a spanner symbol mean, and how do I check fault codes?",
         "answer": "It indicates that the vehicle has reached its scheduled service interval (such as the 10,000 km mark), which is factory-locked in Singapore and requires a quick reset at Vertex Service Centre (standard servicing is 5,000 km optional check, 20,000 km / 1 year, and every 10,000 km thereafter).<br><br><em>Tip: To read warning messages in the top-left instrument cluster, press and hold the <strong>left steering wheel thumb wheel</strong> to pop up and scroll through the active fault list.</em>"
     },
     {
+        "id": "FAQ-023",
         "category": "maintenance",
         "icon": "fa-car-side",
         "question": "How do I fix the ticking or rattling sound coming from the B-pillar right next to my ear?",
         "answer": "B-pillar rattles are often caused by the seatbelt adjustment mechanism, plastic clips inside the pillar panel, or the hollow door panel area right above the armrest. You can check out a visual community demonstration and fix guide here: <a href='https://vt.tiktok.com/ZSp44hLVy/' target='_blank' class='text-emerald-400 underline'>TikTok B-Pillar Rattle Guide</a>, or book an appointment with Vertex for acoustic foam insulation."
     },
     {
+        "id": "FAQ-024",
         "category": "maintenance",
         "icon": "fa-triangle-exclamation",
         "question": "How do owners fix buzzing or rattling noises coming from the door panels?",
         "answer": "Door panel rattles are often caused by loose plastic clips or wiring harnesses vibrating against the inner door metal. A popular community fix is applying single or multi-layer soundproofing/dampening sheets (such as acoustic mats) inside the door trim, which reinforces the clips and eliminates unwanted vibrations."
     },
     {
+        "id": "FAQ-025",
         "category": "maintenance",
         "icon": "fa-wrench",
         "question": "What causes rattling sounds coming from the rear tailgate or boot area over bumps?",
         "answer": "Many owners report that the rear tailgate latch or rubber stoppers/bumpers may need minor adjustment. If the rubber stopper buffers are screwed in too tight or too loose, the tailgate vibrates against the frame over rough roads. Adjusting the height of the rubber twist-buffers on the tailgate corners (or upgrading the hydraulic struts) usually resolves the rattle."
     },
     {
+        "id": "FAQ-026",
         "category": "maintenance",
         "icon": "fa-volume-xmark",
         "question": "Why do I hear a sharp plastic rattling noise when closing the doors or driving over rough patches?",
         "answer": "A common culprit is the rear license plate vibrating against the tailgate body. Owners recommend applying double-sided foam tape, silicone frame pads, or anti-vibration rubber gaskets behind the license plate to cushion it against the car body."
     },
     {
+        "id": "FAQ-027",
         "category": "maintenance",
         "icon": "fa-snowflake",
         "question": "Why does my aircon blow warm air, turn off briefly, or let exhaust smells in during traffic?",
         "answer": "<ul><li><strong>Temporary Cut-Off / Warm Air:</strong> The J6 automatically reduces or pauses the A/C compressor under heavy load (such as climbing steep carpark ramps) or when the main battery drops below 10% to conserve energy. Setting the temp to 23°C can also cause intermittent compressor cycling—lowering it to 20–21°C keeps it consistently cold.</li><li><strong>Exhaust Smells in Recirculation Mode:</strong> According to Vertex, the fresh-air intake flap remains ~15% open even in recirculation mode for cabin safety. Upgrading to an active charcoal HEPA filter helps minimize outside fumes.</li><li><strong>Water Puddles & Fan Noise After Parking:</strong> Clear water puddles under the front of the car and fans running after shutdown ('A/C Self Cleaning' mode) are completely normal condensation drainage and drying functions.</li></ul>"
     },
     {
+        "id": "FAQ-028",
         "category": "maintenance",
         "icon": "fa-droplet",
         "question": "How do I fix juddering, squeaking wipers, and how do I spray the front windscreen washer?",
         "answer": "<ul><li><strong>Wiper Juddering / Squeaking:</strong> Usually caused by hydrophobic windscreen coatings (like Rain-X), hardened stock rubber blades, or misaligned wiper arms. Owners recommend cleaning the blades, adding proper washer fluid, polishing off harsh glass coatings, or upgrading to aftermarket wipers (e.g., Kamatto or Bosch, 21\" & 18\" with M+B adapter) for ~S$39 instead of paying S$120 at the service centre.</li><li><strong>Front Windscreen Washer:</strong> Press the button on the end of the <strong>left steering stalk</strong> firmly past its <em>second detent</em> (a half-press only wipes without spraying).</li></ul>"
     },
     {
+        "id": "FAQ-029",
         "category": "maintenance",
         "icon": "fa-wind",
         "question": "How can I reduce wind noise at highway speeds (above 100 km/h)?",
         "answer": "Because EVs lack engine noise and the J6 has a boxy silhouette with large side mirrors, wind noise is more noticeable above 100 km/h. Owners recommend applying automotive silicone spray (like Würth or WD-40 Silicone) to soften the stock windscreen/door rubber seals, or pasting additional rubber sound-insulation strips around the front windscreen and door frames."
     },
     {
+        "id": "FAQ-030",
         "category": "maintenance",
         "icon": "fa-key",
         "question": "Why did my car auto-lock with a second key inside, or fail to auto-lock when I walked away?",
         "answer": "<ul><li><strong>Auto-Locking with Key Inside:</strong> Vertex confirmed it is normal behavior for the J6 to auto-lock as soon as it detects one smart key walking away from the vehicle, even if a spare smart key remains inside.</li><li><strong>Failing to Auto-Lock on Walk-Away:</strong> Check that all doors and the boot are fully closed, ensure your key fob isn't shielded by phones/AirPods in the same pocket, or replace the key fob's coin battery.</li></ul>"
     },
     {
+        "id": "FAQ-031",
         "category": "maintenance",
         "icon": "fa-bell",
         "question": "Why do my hazard lights blink once or twice randomly when stopped or driving in traffic?",
         "answer": "This is not a fault—it is part of the J6's ADAS Rear Collision / Blind Spot Warning system. When sensors detect a fast-approaching vehicle, motorcycle, or cyclist passing close by in your blind spot, the car automatically flashes the hazard lights briefly to alert them."
     },
     {
+        "id": "FAQ-032",
         "category": "maintenance",
         "icon": "fa-gauge-high",
         "question": "Can I reset the Tire Pressure Monitoring System (TPMS) warning light myself?",
         "answer": "No. For Singapore-spec J6 units, the TPMS reset option is factory-locked in the head unit. After inflating your cold tires to the recommended <strong>250–280 kPa</strong>, you will need to drop by Vertex Service Centre for a quick, free diagnostic reset if the warning persists."
     },
     {
+        "id": "FAQ-033",
         "category": "tinting",
         "icon": "fa-sun",
         "question": "What are owners' opinions on the standard bundled V-Kool window tint?",
         "answer": "While the complimentary V-Kool film provides decent UV protection, many owners note that its infrared (IR) rejection is weak, causing the dashboard to heat up quickly under scorching weather (and metallic tints can slightly weaken stock glass-antenna radio reception). Some members recommend asking the dealer for a window film rebate instead so you can opt for a higher-performance third-party ceramic tint (such as Infratint)."
     },
     {
+        "id": "FAQ-034",
         "category": "tinting",
         "icon": "fa-credit-card",
         "question": "How should I manage physical cashcards when using the OBU?",
         "answer": "If you have an active virtual cashcard (vCashCard) linked, owners strongly advise removing any physical cashcard from the slot to prevent accidental double-charging."
     },
     {
+        "id": "FAQ-035",
         "category": "vep",
         "icon": "fa-passport",
         "question": "How long does the Malaysia VEP RFID registration and installation take?",
         "answer": "Community members who completed the process shared that VEP RFID registration and physical installation at the Woodlands center is straightforward and typically takes less than 30 minutes. Similarly, doing it in Malaysia is straightforward—book an appointment and bring the hardcopy documents. It takes less than 30 minutes if there is no queue (the Sunway Big Box branch is relatively quiet and located in a sheltered mall carpark)."
     },
     {
+        "id": "FAQ-036",
         "category": "vep",
         "icon": "fa-file-lines",
         "question": "How do I register for the Malaysia Vehicle Entry Permit (VEP)?",
         "answer": "<strong>Step-by-Step VEP Registration Guide:</strong><br><br>1. <strong>Prepare Your Documents:</strong> Have your LTA Vehicle Log Card (downloadable via OneMotoring using Singpass), motor insurance certificate with Malaysia cross-border coverage, and a copy of your NRIC/Passport ready.<br><br>2. <strong>Sign Up on the Portal:</strong> Create an account on the official <a href='https://vep.jpj.gov.my' target='_blank' class='text-emerald-400 underline'>Malaysia VEP Portal</a> and verify your email.<br><br>3. <strong>Submit Vehicle Details:</strong> Log in, fill in your particulars and vehicle specs exactly as they appear on your log card, and upload your digital documents.<br><br>4. <strong>Track Approval & Pay:</strong> Check your status on the <a href='https://vepams.jpj.gov.my' target='_blank' class='text-emerald-400 underline'>VEPAMS Portal</a> and complete the processing fee payment online.<br><br>5. <strong>Collect & Install:</strong> Choose home delivery or install your RFID tag at a designated centre in Johor Bahru. For home delivery, install it on your headlamp, while installation in JB will be on the windscreen."
     }
-]
+]	
