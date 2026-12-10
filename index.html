@@ -5,12 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jaecoo J6 Owners SG - Knowledge Base & FAQ</title>
 
-    <!-- Google Tag Manager -->
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NB47X2GT"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DWD2BR9VT0"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
+
+      gtag('config', 'G-DWD2BR9VT0');
     </script>
 
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
@@ -165,4 +167,179 @@
                 if (!response.ok) throw new Error('Failed to load FAQs');
                 allFAQs = await response.json();
                 loadingState.remove();
-                renderFAQs
+                renderFAQs(allFAQs);
+            } catch (error) {
+                loadingState.innerHTML = '<p class="text-red-400">Error loading FAQs. Please ensure faqs.json is in the same folder.</p>';
+            }
+        }
+
+        function renderFAQs(faqs) {
+            faqContainer.innerHTML = '';
+            
+            faqs.forEach(faq => {
+                const card = document.createElement('div');
+                card.className = 'faq-card bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl transition-all';
+                card.setAttribute('data-category', faq.category);
+
+                const faqIdBadge = faq.id
+                    ? `<span class="inline-block text-[11px] font-mono font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded mb-1">${faq.id}</span>`
+                    : '';
+
+                card.innerHTML = `
+                    <div class="flex items-start justify-between gap-4 cursor-pointer faq-header">
+                        <div class="flex items-start space-x-3">
+                            <span class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center font-bold text-sm shrink-0 border border-emerald-500/20 mt-0.5"><i class="fa-solid ${faq.icon}"></i></span>
+                            <div>
+                                ${faqIdBadge}
+                                <h3 class="font-semibold text-white text-base sm:text-lg">${faq.question}</h3>
+                            </div>
+                        </div>
+                        <i class="fa-solid fa-chevron-down text-slate-400 transition-transform duration-200 mt-1 shrink-0"></i>
+                    </div>
+                    <div class="faq-body max-h-0 overflow-hidden transition-all duration-300 ease-out text-slate-300 text-sm leading-relaxed pl-11">
+                        <div class="pt-4">
+                            <p>${faq.answer}</p>
+                        </div>
+                    </div>
+                `;
+
+                faqContainer.appendChild(card);
+            });
+
+            initInteractivity();
+            filterFAQs();
+        }
+
+        function initInteractivity() {
+            document.querySelectorAll('.faq-header').forEach(header => {
+                header.removeEventListener('click', header._listener);
+                header._listener = () => {
+                    const card = header.closest('.faq-card');
+                    const body = card.querySelector('.faq-body');
+                    const icon = header.querySelector('.fa-chevron-down');
+                    
+                    const isOpen = body.style.maxHeight && body.style.maxHeight !== '0px';
+                    
+                    if (isOpen) {
+                        body.style.maxHeight = '0px';
+                        icon.style.transform = 'rotate(0deg)';
+                    } else {
+                        body.style.maxHeight = body.scrollHeight + 'px';
+                        icon.style.transform = 'rotate(180deg)';
+                    }
+                };
+                header.addEventListener('click', header._listener);
+            });
+        }
+
+        function filterFAQs() {
+            const query = searchInput.value.toLowerCase().trim();
+            const cards = document.querySelectorAll('.faq-card');
+            let visibleCount = 0;
+
+            cards.forEach(card => {
+                const category = card.getAttribute('data-category');
+                const text = card.textContent.toLowerCase();
+                
+                const matchesCategory = (currentCategory === 'all' || category === currentCategory);
+                const matchesSearch = (text.includes(query));
+
+                if (matchesCategory && matchesSearch) {
+                    card.style.display = 'block';
+                    visibleCount++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            if (visibleCount === 0) {
+                noResults.classList.remove('hidden');
+            } else {
+                noResults.classList.add('hidden');
+            }
+        }
+
+        searchInput.addEventListener('input', filterFAQs);
+
+        categoryButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                categoryButtons.forEach(btn => {
+                    btn.classList.remove('bg-emerald-600', 'text-white', 'shadow-md');
+                    btn.classList.add('bg-slate-900', 'text-slate-300', 'border', 'border-slate-800', 'hover:bg-slate-800');
+                });
+                button.classList.remove('bg-slate-900', 'text-slate-300', 'border', 'border-slate-800', 'hover:bg-slate-800');
+                button.classList.add('bg-emerald-600', 'text-white', 'shadow-md');
+
+                currentCategory = button.getAttribute('data-category');
+                filterFAQs();
+            });
+        });
+
+        // Initial Load
+        loadFAQs();
+    </script>
+
+    <!-- Support Modal / Section -->
+    <div id="supportModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-sm hidden">
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl max-w-md w-full p-6 shadow-2xl relative animate-in fade-in zoom-in duration-200">
+            <button id="closeSupportBtn" class="absolute top-4 right-4 text-slate-400 hover:text-white w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center transition-all cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="text-center mb-5">
+                <div class="w-14 h-14 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-2xl mx-auto mb-3 border border-amber-500/20 shadow-lg">
+                    <i class="fa-solid fa-mug-hot"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white">Buy Me a Milo</h3>
+                <p class="text-xs text-slate-300 mt-2 leading-relaxed">
+                    Thank you for your support! Please scan the QR code or click on the link below to buy me a Milo. The QR code image can be saved in your gallery if you wish to do so later.
+                </p>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="bg-slate-950 p-4 rounded-2xl border border-slate-800 text-center">
+                    <div class="w-48 h-48 mx-auto bg-white rounded-xl border border-slate-800 flex items-center justify-center p-2 shadow-inner">
+                        <img src="30709.jpg" alt="PayLah QR Code" class="w-full h-full object-contain rounded-lg">
+                    </div>
+                    <p class="text-[11px] text-slate-400 mt-2">Long-press or right-click QR code to save to gallery</p>
+                </div>
+
+                <a href="https://www.dbs.com.sg/personal/mobile/paylink/index.html?tranRef=dnxu8N4Kjz" target="_blank" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-bold text-sm flex items-center justify-center space-x-2 shadow-lg shadow-amber-500/20 hover:opacity-95 transition-all">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    <span>Open PayLah! Link</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script for Modal Interactivity -->
+    <script>
+        const openSupportBtn = document.getElementById('openSupportBtn');
+        const closeSupportBtn = document.getElementById('closeSupportBtn');
+        const supportModal = document.getElementById('supportModal');
+
+        if (openSupportBtn && supportModal) {
+            openSupportBtn.addEventListener('click', (e) => {
+                e.preventDefault();
+                supportModal.classList.add('flex');
+                supportModal.classList.remove('hidden');
+            });
+        }
+
+        if (closeSupportBtn && supportModal) {
+            closeSupportBtn.addEventListener('click', () => {
+                supportModal.classList.add('hidden');
+                supportModal.classList.remove('flex');
+            });
+        }
+
+        if (supportModal) {
+            supportModal.addEventListener('click', (e) => {
+                if (e.target === supportModal) {
+                    supportModal.classList.add('hidden');
+                    supportModal.classList.remove('flex');
+                }
+            });
+        }
+    </script>
+</body>
+</html>
