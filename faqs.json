@@ -90,10 +90,10 @@
         "answer": "While regional brochures cite 426 km (NEDC), Singapore's official rating for the Cat A RWD (65.69 kWh) is 354 km WLTP Combined (507 km WLTP City). In real-world mixed driving, owners typically achieve <strong>310–360 km per charge</strong>.<br>Personally, my range is 383-385 km at 100%, with average 11.7 kWh/100km on the odometer."
     },
     {
-        "category": "range",
+        "category": "charging",
         "icon": "fa-gas-pump",
         "question": "What should I know about public charging networks?",
-        "answer": "To charge, you will need to download the app of the company you are charging with (e.g., Charge+, SP, GoParkin, ENEReady). Public AC chargers in Singapore mostly range from $0.60/kWh onwards, while DC chargers (especially in malls) cost more and enforce idle fees—typically $0.50/min after a 15–30 minute grace period once charging completes. <em>Tip: Ensure your car is in Park/Lock mode if a station gets stuck on 'Activating'.</em>"
+        "answer": "To charge, you will need to download the app of the company you are charging with (e.g., Charge+, SP, GoParkin, ENEReady). Public AC chargers in Singapore mostly range from $0.60/kWh onwards [as of Dec 2026], while DC chargers (especially in malls) cost more and enforce idle fees—typically $0.50/min after a 15–30 minute grace period once charging completes. <em>Tip: Ensure your car is in Park/Lock mode if a station gets stuck on 'Activating'.</em>"
     },
     {
         "category": "mods",
