@@ -262,7 +262,7 @@
         "id": "FAQ-038",
         "category": "infotainment",
         "icon": "fa-display",
-        "question": "Why does a 'Demo Mode' message appear in the middle of the infotainment screen when connecting to Wi-Fi, and how do I clear it?",
-        "answer": "This message can appear in the middle of the screen when connecting to a Wi-Fi network. Connecting the infotainment system to your phone's personal hotspot typically makes the message disappear."
+        "question": "Why does a 'Demo Mode' message or watermark appear on the infotainment screen, and how do I remove it?",
+        "answer": "This can appear on new head units or when connecting CarPlay/Android Auto or accessories. Connecting the infotainment system to a Wi-Fi network or your phone's personal hotspot (and re-pairing if needed) typically clears the demo message."
     }
 ]
