@@ -265,4 +265,11 @@
         "question": "Why does a 'Demo Mode' message or watermark appear on the infotainment screen, and how do I remove it?",
         "answer": "This can appear on new head units or when connecting CarPlay/Android Auto or accessories. Connecting the infotainment system to a Wi-Fi network or your phone's personal hotspot (and re-pairing if needed) typically clears the demo message."
     }
+    {
+    "id": "FAQ-039",
+    "category": "maintenance",
+    "icon": "fa-snowflake",
+    "question": "What do the Ventilation, Bluetooth ANC, and AC Clean aircon settings do?",
+    "answer": "<ul><li><strong>Ventilation:</strong> Automatically cycles fresh outside air into the cabin to prevent CO₂ buildup, reduce humidity, and purge stale air while driving or before entering the vehicle.</li><li><strong>Bluetooth ANC (Active Noise Cancellation):</strong> Automatically lowers the AC fan speed and suppresses blower noise during Bluetooth phone calls for clearer audio and microphone pickup.</li><li><strong>AC Clean:</strong> Runs an automatic after-blow cycle for a few minutes after you turn off and lock the vehicle, using auxiliary power to dry condensation on the evaporator coils and help prevent mold and musty odors.</li></ul>"
+}
 ]
